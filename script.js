@@ -1,10 +1,10 @@
 // OpenWeatherMap API Key
-const WEATHER_API_KEY = "APNI_WEATHER_KEY_DALO";
+const WEATHER_API_KEY = "Enter_Your_Key";
 
-const NEWS_API_KEY = "APNI_NEWS_KEY_DALO";
+const NEWS_API_KEY = "Enter_Your_Key";
 
 // Gemini API Key
-const GEMINI_API_KEY = "APNI_GEMINI_KEY_DALO";
+const GEMINI_API_KEY = "Enter_Your_Key";
 
 
 
@@ -108,7 +108,7 @@ async function generateSummary() {
     try {
 
         const response = await fetch(
-            `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?key=${GEMINI_API_KEY}`,
+            `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent?key=${GEMINI_API_KEY}`,
             {
                 method: "POST",
                 headers: {
